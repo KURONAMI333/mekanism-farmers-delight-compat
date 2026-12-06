@@ -19,6 +19,7 @@ Farmer's Delight and Mekanism are both required. There is nothing to configure; 
 <p><img src="https://media.forgecdn.net/attachments/description/1537959/description_a7712950-22d2-40cb-94f6-b8edc51870b9.png" alt="" width="776" height="56"></p>
 
 All Rights Reserved. Free to include in any modpack, on any platform, monetised or not; no permission or credit needed. Redistributing this mod on its own or a modified copy needs written permission.
+Source code: https://github.com/KURONAMI333/mekanism-farmers-delight-compat
 
 Farmer's Delight and Mekanism belong to their respective authors. This is an unofficial add-on, not affiliated with either project.
 
